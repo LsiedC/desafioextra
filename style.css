@@ -1,0 +1,41 @@
+.purple{
+    background-color: rgb(189, 118, 255);
+    justify-content: center;
+    display: flex;
+    padding: 30px;
+}
+.blue{
+    background-color: rgb(0, 140, 255);
+    padding: 20px;
+    margin: 30px;
+}
+.amarelo{
+    background-color: yellow;
+    padding: 20px;
+    margin: 10px;
+}
+.amareloc{
+    background-color: yellow;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 100%;
+}
+
+.lado{
+    background-color: yellow;
+    padding-right:80px;
+    margin:10px;
+}
+.baixo{
+    padding-bottom: 80px;
+}
+.baixo07{
+    padding-bottom: 90px;
+}
+.margin0{
+    margin-top: 20px;
+}
+
+.flex{
+    display: flex;
+}
